@@ -4,7 +4,7 @@ An end-to-end portfolio project analysing the Brazilian E-Commerce Public Datase
 
 ## Dashboard overview
 
-![Olist dashboard overview](images/olist_dashboard_overview.png)
+![Olist dashboard overview](olist_dashboard_overview.png)
 
 ## Project objectives
 
@@ -33,34 +33,34 @@ An end-to-end portfolio project analysing the Brazilian E-Commerce Public Datase
 ## Visual analysis
 
 ### Monthly sales trend
-![Monthly sales](images/monthly_sales.png)
+![Monthly sales](monthly_sales.png)
 
 ### Top product categories
-![Category sales](images/category_sales.png)
+![Category sales](category_sales.png)
 
 ### Payment methods
-![Payment analysis](images/payment_analysis.png)
+![Payment analysis](payment_analysis.png)
 
 ### Customer review distribution
-![Review distribution](images/review_distribution.png)
+![Review distribution](review_distribution.png)
 
 ### Delivery performance
-![Delivery performance](images/delivery_performance.png)
+![Delivery performance](delivery_performance.png)
 
 ### Review score and delivery status
-![Review vs delivery](images/review_vs_delivery.png)
+![Review vs delivery](review_vs_delivery.png)
 
 ### Seller late-delivery rate
-![Seller late delivery](images/seller_late_delivery.png)
+![Seller late delivery](seller_late_delivery.png)
 
 ### Top sellers by delivered product sales
-![Top sellers](images/top_sellers_sales.png)
+![Top sellers](top_sellers_sales.png)
 
 ## SQL analyses
 
 The SQL file contains MySQL 8+ queries for overall sales, seller performance, product categories, payment methods, review distribution, review versus delivery, delivery performance, seller-wise late delivery and monthly sales.
 
-See [`sql/olist_analysis.sql`](sql/olist_analysis.sql).
+See [`olist_analysis.sql`](olist_analysis.sql).
 
 ## Dataset
 
@@ -84,7 +84,7 @@ Expected files:
 1. Download the Olist CSV files from the Kaggle source.
 2. Create a MySQL database.
 3. Import the CSV files as tables using the exact table names above (without `.csv`).
-4. Open `sql/olist_analysis.sql` in MySQL Workbench.
+4. Open `olist_analysis.sql` in MySQL Workbench.
 5. Select the correct schema and execute each analysis section.
 6. Confirm that the imported dataset version matches the one used for the documented results.
 
@@ -97,7 +97,7 @@ Expected files:
 - November 2017 is the highest-sales month.
 - Delivery delays should be investigated across seller dispatch, courier handoff, route and destination factors.
 
-More detail: [`docs/business_insights.md`](docs/business_insights.md).
+More detail: [Business insights](business_insights.md) and [dashboard metric definitions](dashboard_metrics.md).
 
 ## Definitions and limitations
 
@@ -116,25 +116,20 @@ More detail: [`docs/business_insights.md`](docs/business_insights.md).
 ## Repository structure
 
 ```text
-olist-ecommerce-sql-analysis/
-├── data/
-│   └── README.md
-├── docs/
-│   ├── business_insights.md
-│   └── dashboard_metrics.md
-├── images/
-│   ├── olist_dashboard_overview.png
-│   ├── monthly_sales.png
-│   ├── category_sales.png
-│   ├── payment_analysis.png
-│   ├── review_distribution.png
-│   ├── delivery_performance.png
-│   ├── review_vs_delivery.png
-│   ├── seller_late_delivery.png
-│   └── top_sellers_sales.png
-├── sql/
-│   └── olist_analysis.sql
-└── README.md
+olist-ecommerce-sql-analysiss/
+├── README.md
+├── business_insights.md
+├── dashboard_metrics.md
+├── olist_analysis.sql
+├── olist_dashboard_overview.png
+├── monthly_sales.png
+├── category_sales.png
+├── payment_analysis.png
+├── review_distribution.png
+├── delivery_performance.png
+├── review_vs_delivery.png
+├── seller_late_delivery.png
+└── top_sellers_sales.png
 ```
 
 ## Tools
